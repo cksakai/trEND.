@@ -1,0 +1,260 @@
+html{
+  height: 100%;
+  width: 100%;
+  font-family: 'Bebas Neue', sans-serif;
+  font-family: 'Bitter', serif;
+
+  font-size:5mm
+}
+#scoreBar {
+  width: 100%;
+  height: 15px;
+  margin-top: 0px;
+  border-radius: 5px;
+  background-color: #ccc; /* Default color before update */
+  transition: background-color 0.3s ease;
+}
+
+/* Modal Style */
+.popup-overlay {
+  display: none; /* Hidden by default */
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.4); /* Dark background */
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+.popup-content p {
+  font-size: 130px;        /* Change to whatever size you like */
+  text-align: center;     /* Options: left, center, right */
+
+  color: #FFF;            /* Optional: text color */
+  margin: 0;              /* Optional: remove default spacing */
+  padding: 30px 0;        /* Add spacing above/below */
+   display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 30px 40px;
+    position: relative;
+}
+.popup-content p1{
+color: #FFF;
+}
+
+
+.popup-content {
+  background-color: #000;
+  padding: 30px 40px;
+  border-radius: 10px;
+  text-align: center;
+  font-family: 'Montserrat', sans-serif;
+  box-shadow: 0 0 10px rgba(0,0,0,0.25);
+  max-width: 250px;
+  max-height: 250px;
+  height:80%;
+  width: 80%;
+}
+
+.close-btn {
+  position: absolute;
+  right: 20px;
+  top: 15px;
+  font-size: 24px;
+  cursor: pointer;
+  color: #FFF;
+}
+
+
+
+/* Close Button */
+
+
+.close:hover,
+.close:focus {
+  color: black;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+montserrat-<uniquifier> {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: bold;
+}
+body {
+    font-family: roboto;
+    background-color:#000000;
+    margin: 0;
+    padding: 0;
+}
+.container {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 10px;
+    background-color: #1a1a1a;
+    border-radius: 15px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+
+}
+h1, p, h2 {
+    text-align: center;
+  font-family: 'Montserrat', sans-serif;
+  font-family: 'Montserrat', serif;
+  font-weight:bold;
+  color:#FFFFFF;
+
+}
+h1{
+    font-size: 60px;
+}
+
+
+
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f1f1f1;
+  min-width: 160px;
+  max-height: 200px;
+  overflow-y: auto;
+  box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+  z-index: 1;
+}
+
+.dropdown-content input {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 8px;
+  border: none;
+  border-bottom: 1px solid #ddd;
+}
+
+.dropdown-content a {
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+}
+
+.dropdown-content a:hover {
+  background-color: #ddd;
+}
+
+.show {
+  display: block;
+}
+
+
+.question-block {
+  margin-bottom: 40px;
+}
+
+.question-text {
+  font-family: sans-serif;
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.scale-container {
+  gap: 15px;
+}
+
+/* Horizontal layout */
+.horizontal-scale {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+
+/* Vertical layout */
+.vertical-scale {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-left: 40px;
+}
+
+.bubble {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 30px;
+  height: 30px;
+  border: 2px solid #888;
+  border-radius: 50%;
+  cursor: pointer;
+  outline: none;
+  transition: background 0.2s ease-in-out;
+}
+
+.bubble:checked {
+  background-color: #77bb41;
+  border-color: #77bb41;
+}
+
+label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: sans-serif;
+  font-size: 14px;
+  color:#FFFFFF;
+   font-family: 'Montserrat', sans-serif;
+    font-family: 'Montserrat', serif;
+    font-weight:normal;
+}
+.search-dropdown {
+  position: relative;
+  margin: 0 auto 20px auto; /* center horizontally */
+  width: 100%;
+  max-width: 300px;
+  margin-left: calc(50% - 150px - 13px); /* 150px is half of 300px width, 20px offset to the left */
+  margin-bottom: 20px;
+  justify-content: center;
+}
+
+#searchInput {
+  width: 100%;
+  padding: 10px;
+  border: 2px solid #ccc;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+.options-list {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  border: 1px solid #ddd;
+  border-top: none;
+  border-radius: 0 0 5px 5px;
+  background: white;
+  z-index: 999;
+  max-height: 200px;
+  overflow-y: auto;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.option {
+  padding: 10px;
+  cursor: pointer;
+}
+
+.option:hover {
+  background-color: #f2f2f2;
+}
+
