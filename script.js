@@ -7,7 +7,7 @@ document.getElementById("processArticle").addEventListener("click", async () => 
         document.getElementById("loading").style.display = "block";
 
         try {
-            const response = await fetch('https://myapp-alb-958696135.us-west-1.elb.amazonaws.com/evaluate', {
+            const response = await fetch('https://api.trendsustainability.org/evaluate', {
                 method: 'POST',
                 headers: {
                     'Content-Type': 'application/json'
