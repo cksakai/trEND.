@@ -1,3 +1,10 @@
+document.addEventListener("keydown", async (event) => {
+    if (event.key === "Enter") {
+        // Optionally, check if a specific input or element is focused, if needed
+        document.getElementById("processArticle").click(); // Trigger the button click
+    }
+});
+
 document.getElementById("processArticle").addEventListener("click", async () => {
     const articleUrl = document.getElementById("articleUrl").value;
     console.log("Sending URL to backend:", articleUrl);
