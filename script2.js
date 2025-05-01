@@ -58,7 +58,9 @@ const itemMap = new Map([
   ["Vans", 6],
   ["Victoria’s Secret / Pink", 3],
   ["Wrangler", 7],
-  ["Zara", 4]
+  ["Zara", 4],
+  ["Other(Small Business)", 9],
+  ["Other(Fast Fashion)", 3]
 ]);
 
 
