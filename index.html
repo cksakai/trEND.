@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>trEND. sustainability index</title>
+    <link href="/styles.css" rel="stylesheet"/>
+    <link href="style.css" rel="stylesheet" type="text/css" />
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&amp;display=swap" rel="stylesheet"/>
+    <link href="favicon.ico" rel="icon" type="image/x-icon"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@300&display=swap" rel="stylesheet">
+</head>
+<!-- Google tag (gtag.js) -->
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-GFG3RMWZ5Q"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-GFG3RMWZ5Q');
+</script>
+<body>
+<div class="top-right-menu">
+    <a href="https://www.tiktok.com/@trend5625?_t=ZP-8vkVfufoAkI&_r=1" target="_blank" class="tiktok-button">
+        <img src="images/tiktok-logo.png" alt="TikTok Logo" class="tiktok-logo">
+
+        TikTok
+    </a>
+    <button onclick="location.href='index.html'">Sustainability Calculator</button>
+    <button onclick="location.href='page2.html'">Manual Calculator</button>
+    <button onclick="location.href='about.html'">About</button>
+</div>
+<div class="container">
+
+    <h1>trEND.</h1>
+
+    <p>Enter the URL of a piece of clothing to get a sustainability score:</p>
+
+    <input id="articleUrl" placeholder="https://example.com" required="" type="url"/>
+    <button id="processArticle">Go!</button>
+    <div id="loading" style="display: none;">
+        <div class="dots">
+            <div class="dot"></div>
+            <div class="dot"></div>
+            <div class="dot"></div>
+        </div>
+        <p id="loading-text">loading...</p>
+    </div>
+    <div class="hidden" id="result">
+        <h2>Score:</h2>
+        <textarea id="articleContent" readonly="" rows="20"></textarea>
+    </div>
+</div>
+
+<!-- Popup HTML Structure -->
+<div id="customPopup" class="popup-overlay">
+    <div class="popup-content">
+        <span class="close-btn" onclick="closePopup()">&times;</span>
+        <div class="popup-item-name" id="popupItemName"></div>  <!-- Item name -->
+        <p>Your Score:</p>
+        <div class="popup-score" id="popupMessage"></div>       <!-- Score -->
+        <div id="scoreBar"></div>                               <!-- Score bar -->
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+
+
+</body>
+<p1>
+</p1>
+
+
+<footer>
+
+    <p2>*Although the site has been designed to minimize this error, trEND uses AI, we cannot guarantee that all the information is correct.<br></p2>
+
+</footer>
+</html>
