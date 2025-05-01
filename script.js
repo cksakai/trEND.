@@ -7,7 +7,7 @@ document.getElementById("processArticle").addEventListener("click", async () => 
         document.getElementById("loading").style.display = "block";
 
         try {
-            const response = await fetch('https://backend.trendsustainability.org/evaluate', {
+            const response = await fetch('https://backend.trendsustainability.org:3000/evaluate', {
                 method: 'POST',
                 headers: {
                     'Content-Type': 'application/json'
