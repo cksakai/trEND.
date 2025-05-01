@@ -91,7 +91,7 @@ montserrat-<uniquifier> {
 body {
     font-family: roboto;
     background-color:#000000;
-    margin: 0;
+    margin-top: 10px;
     padding: 0;
 }
 .container {
@@ -103,7 +103,7 @@ body {
     box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
 
 }
-h1, p, h2 {
+h1, p, h3 {
     text-align: center;
   font-family: 'Montserrat', sans-serif;
   font-family: 'Montserrat', serif;
@@ -111,8 +111,19 @@ h1, p, h2 {
   color:#FFFFFF;
 
 }
+h2{
+text-align: center;
+  font-family: 'Montserrat', sans-serif;
+  font-family: 'Montserrat', serif;
+  font-weight:bold;
+  color:#FFFFFF;
+  margin-top:0px;
+  margin-bottom:30px;
+  font-size: 15px;
+}
 h1{
     font-size: 60px;
+    margin-bottom:0px;
 }
 
 
@@ -257,4 +268,43 @@ label {
 .option:hover {
   background-color: #f2f2f2;
 }
+.top-right-menu {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 20px; /* Adjust as needed */
+  gap: 10px;     /* Space between buttons */
+  position: absolute;
+  top: 0;
+  right: 0;
+}
 
+/* Shared style for all buttons and links */
+.top-right-menu button,
+.top-right-menu a.tiktok-button {
+  display: inline-flex;
+  align-items: center;
+  padding: 10px 15px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 14px;
+  background-color: #1a1a1a;
+  color: white;
+  text-decoration: none;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+/* Optional: Hover effect */
+.top-right-menu button:hover,
+.top-right-menu a.tiktok-button:hover {
+  background-color: #333;
+}
+
+/* TikTok logo styling */
+.tiktok-logo {
+  width: 20px;
+  height: 20px;
+  margin-right: 8px;
+}
