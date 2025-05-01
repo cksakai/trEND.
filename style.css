@@ -1,0 +1,394 @@
+html{
+  height: 100%;
+  width: 100%;
+  font-family: 'Bebas Neue', sans-serif;
+  font-family: 'Bitter', serif;
+
+  font-size:5mm
+}
+
+
+
+
+
+#scoreBar {
+  width: 100%;
+  height: 15px;
+  margin-left: 32px;
+  margin-top: 0px;
+  border-radius: 5px;
+  background-color: #ccc; /* Default color before update */
+  transition: background-color 0.3s ease;
+}
+
+/* Modal Style */
+.popup-overlay {
+  display: none; /* Hidden by default */
+  position: fixed;
+  padding-left: 40%;
+  padding-top: 10%;
+ justify-content: center;
+  align-items: center;
+  top: 0; /* Ensures it starts at the top of the viewport */
+  left: 0; /* Ensures it starts at the left of the viewport */
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.4); /* Dark background */
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.arrow-btn {
+    margin-top: 20px;
+    padding: 10px;
+    font-size: 20px;
+    cursor: pointer;
+    border: none;
+    background-color: transparent;
+    transition: transform 0.3s ease;
+}
+
+/* Add some hover effect to the arrow */
+.arrow-btn:hover {
+    transform: scale(1.2);
+}
+
+/* Score Style (Big font in the middle) */
+.popup-score {
+    font-size: 80px;
+    font-weight: bold;
+    color: #FFF;
+    margin: 20px 0;
+}
+
+.popup-item-name {
+    font-size: 13px; /* Small font size */
+    color: #FFF;
+    margin-top: 0;
+}
+
+.popup-content {
+  background-color: #000;
+  padding: 30px 40px;
+  border-radius: 10px;
+  text-align: center;
+  font-family: 'Montserrat', sans-serif;
+  box-shadow: 0 0 10px rgba(0,0,0,0.25);
+  max-width: 250px;
+  max-height: 250px;
+  height:80%;
+  width: 80%;
+  position: relative;
+}
+
+.close-btn {
+  position: absolute;
+  right: 20px;
+  top: 15px;
+  font-size: 24px;
+  cursor: pointer;
+  color: #FFF;
+}
+
+
+
+/* Close Button */
+
+
+.close:hover,
+.close:focus {
+  color: black;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.montserrat-<uniquifier> {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: bold;
+}
+body {
+    font-family: roboto;
+    background-color:#000000;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 800px;
+    margin: 120px auto;
+    padding: 20px;
+    background-color: #1a1a1a;
+    border-radius: 15px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+
+}
+
+button {
+    display: block;
+    margin-top: 10px;
+    padding: 10px 15px;
+    background-color: #77bb41;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #669c35;
+}
+
+.hidden {
+    display: none;
+}
+
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+#content {
+    font-family: 'Roboto', sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+h1, p {
+    text-align: center;
+  font-family: 'Montserrat', sans-serif;
+  font-family: 'Montserrat', serif;
+  font-weight:bold;
+  color:#FFFFFF;
+
+}
+h2{
+text-align: center;
+  font-family: 'Montserrat', sans-serif;
+  font-family: 'Montserrat', serif;
+  font-weight:bold;
+  color:#FFFFFF;
+  margin-top:0px;
+  margin-bottom:30px;
+  font-size: 15px;
+}
+h1{
+    font-size: 60px;
+}
+h3{
+  text-align: center;
+
+
+}
+.top-right-menu {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 20px; /* Adjust as needed */
+  gap: 10px;     /* Space between buttons */
+  position: absolute;
+  top: 0;
+  right: 0;
+}
+
+/* Shared style for all buttons and links */
+.top-right-menu button,
+.top-right-menu a.tiktok-button {
+  display: inline-flex;
+  align-items: center;
+  padding: 10px 15px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 14px;
+  background-color: #1a1a1a;
+  color: white;
+  text-decoration: none;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+/* Optional: Hover effect */
+.top-right-menu button:hover,
+.top-right-menu a.tiktok-button:hover {
+  background-color: #333;
+}
+
+/* TikTok logo styling */
+.tiktok-logo {
+  width: 20px;
+  height: 20px;
+  margin-right: 8px;
+}
+
+
+.container1{
+  max-width: 600px;
+  margin:auto;
+  padding-top: 4px;
+  padding-bottom: 6%;
+  background-color: #fff;
+  border-radius: 15px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+p1{
+  text-align: center;
+
+}
+
+
+input[type="url"], button {
+    display: block;
+    margin: 10px auto;
+}
+
+/* Tablet */
+@media only screen and (min-width: 600px) and (max-width: 900px) {
+    body {
+        font-size: 90%;
+    }
+    .container {
+        padding: 15px;
+    }
+    input[type="url"], textarea {
+        font-size: 90%;
+    }
+}
+
+/* Mobile */
+@media only screen and (max-width: 600px) {
+    body {
+        font-size: 85%;
+    }
+    .container {
+        padding: 10px;
+    }
+    input[type="url"], textarea, button {
+        font-size: 85%;
+        width: 100%;
+    }
+    button {
+        margin-top: 20px;
+    }
+}
+
+input[type="url"] {
+    padding: 10px 15px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 80%;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+input[type="url"]::placeholder {
+    color: #aaa;
+}
+
+input[type="url"]:focus {
+    border-color: #007BFF;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+#articleContent {
+  font-family: Arial, sans-serif;
+
+    font-size: 18px;
+    width: 100%;
+    height: 400px;
+    border: 2px solid #007BFF;
+    border-radius: 10px;
+    padding: 15px;
+    box-sizing: border-box;
+    resize: none;
+}
+p2{
+
+  font-size:small;
+  color:black
+
+}
+footer {
+
+    padding: 10px;
+    text-align: center;
+    color: #007BFF;
+    text-decoration: none;
+}
+
+#cookie-banner {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background-color: #fff;
+    color: #333;
+    text-align: center;
+    padding: 10px;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+    box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.1);
+    font-size: 85%;
+}
+
+#cookie-banner button {
+    margin: 1 auto;
+    padding: 5px 10px;
+    background-color: #007BFF;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 90%;
+}
+
+#cookie-banner button:hover {
+    background-color: #0056b3;
+}
+
+/* For mobiles, make the font a bit smaller to fit nicely */
+@media only screen and (max-width: 600px) {
+    #cookie-banner {
+        font-size: 80%;
+    }
+}
+
+.dots {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+    background-color: #007BFF;
+    border-radius: 50%;
+    margin: 0 5px;
+    animation: bounce 0.45s infinite alternate;
+}
+
+.dot:nth-child(2) {
+    animation-delay: 0.1s;
+}
+
+.dot:nth-child(3) {
+    animation-delay: 0.2s;
+}
+
+@keyframes bounce {
+    from {
+        transform: translateY(0);
+    }
+    to {
+        transform: translateY(-5px);
+    }
+}
+
+
+
