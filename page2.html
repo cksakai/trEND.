@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>trEND. sustainability index</title>
+    <link href="/styles.css" rel="stylesheet"/>
+    <link href="style2.css" rel="stylesheet" type="text/css" />
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&amp;display=swap" rel="stylesheet"/>
+    <link href="favicon.ico" rel="icon" type="image/x-icon"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@300&display=swap" rel="stylesheet">
+</head>
+<!-- Google tag (gtag.js) -->
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-GFG3RMWZ5Q"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-GFG3RMWZ5Q');
+</script>
+<body>
+<div class="top-right-menu">
+    <a href="https://www.tiktok.com/@trend5625?_t=ZP-8vkVfufoAkI&_r=1" target="_blank" class="tiktok-button">
+        <img src="images/tiktok-logo.png" alt="TikTok Logo" class="tiktok-logo">
+
+        TikTok
+    </a>
+    <button onclick="location.href='index.html'">Sustainability Calculator</button>
+    <button onclick="location.href='page2.html'">Manual Calculator</button>
+    <button onclick="location.href='about.html'">About</button>
+</div>
+<h1>trEND.</h1>
+<h2>Sustainability Calculator</h2>
+
+
+<div class="container">
+
+    <h3>Select clothing brand:</h3>
+    <div class="search-dropdown">
+        <input type="text" id="searchInput" placeholder="Search for a brand..." onkeyup="filterOptions()" onclick="showOptions()" autocomplete="off">
+        <div id="searchOptions" class="options-list">
+            <div class="option" onclick="selectOption('Abercrombie')">Abercrombie</div>
+            <div class="option" onclick="selectOption('Adidas')">Adidas</div>
+            <div class="option" onclick="selectOption('Aeropostale')">Aeropostale</div>
+            <div class="option" onclick="selectOption('American Eagle')">American Eagle</div>
+            <div class="option" onclick="selectOption('Armani')">Armani</div>
+            <div class="option" onclick="selectOption('Banana Republic')">Banana Republic</div>
+            <div class="option" onclick="selectOption('Brandy Melville')">Brandy Melville</div>
+            <div class="option" onclick="selectOption('Burberry')">Burberry</div>
+            <div class="option" onclick="selectOption('Champion')">Champion</div>
+            <div class="option" onclick="selectOption('Chanel')">Chanel</div>
+            <div class="option" onclick="selectOption('Coach')">Coach</div>
+            <div class="option" onclick="selectOption('Columbia')">Columbia</div>
+            <div class="option" onclick="selectOption('Cotton On')">Cotton On</div>
+            <div class="option" onclick="selectOption('Dior')">Dior</div>
+            <div class="option" onclick="selectOption('Eddie Bauer')">Eddie Bauer</div>
+            <div class="option" onclick="selectOption('Edikted')">Edikted</div>
+            <div class="option" onclick="selectOption('Forever 21')">Forever 21</div>
+            <div class="option" onclick="selectOption('Free People')">Free People</div>
+            <div class="option" onclick="selectOption('Garage')">Garage</div>
+            <div class="option" onclick="selectOption('Gap')">Gap</div>
+            <div class="option" onclick="selectOption('Gucci')">Gucci</div>
+            <div class="option" onclick="selectOption('Hanes')">Hanes</div>
+            <div class="option" onclick="selectOption('Hermès')">Hermès</div>
+            <div class="option" onclick="selectOption('H&M')">H&M</div>
+            <div class="option" onclick="selectOption('Hollister')">Hollister</div>
+            <div class="option" onclick="selectOption('Hot Topic')">Hot Topic</div>
+            <div class="option" onclick="selectOption('Hugo Boss')">Hugo Boss</div>
+            <div class="option" onclick="selectOption('Kate Spade')">Kate Spade</div>
+            <div class="option" onclick="selectOption('Levi\'s')">Levi&#39;s</div>
+            <div class="option" onclick="selectOption('Louis Vuitton')">Louis Vuitton</div>
+            <div class="option" onclick="selectOption('Lululemon')">Lululemon</div>
+            <div class="option" onclick="selectOption('Madewell')">Madewell</div>
+            <div class="option" onclick="selectOption('New Balance')">New Balance</div>
+            <div class="option" onclick="selectOption('Nike')">Nike</div>
+            <div class="option" onclick="selectOption('Old Navy')">Old Navy</div>
+            <div class="option" onclick="selectOption('PacSun')">PacSun</div>
+            <div class="option" onclick="selectOption('Patagonia')">Patagonia</div>
+            <div class="option" onclick="selectOption('Prada')">Prada</div>
+            <div class="option" onclick="selectOption('Puma')">Puma</div>
+            <div class="option" onclick="selectOption('Quiksilver / Volcom')">Quiksilver / Volcom</div>
+            <div class="option" onclick="selectOption('Ralph Lauren')">Ralph Lauren</div>
+            <div class="option" onclick="selectOption('Shein')">Shein</div>
+            <div class="option" onclick="selectOption('Stüssy')">Stüssy</div>
+            <div class="option" onclick="selectOption('Temu')">Temu</div>
+            <div class="option" onclick="selectOption('The North Face')">The North Face</div>
+            <div class="option" onclick="selectOption('Timberland')">Timberland</div>
+            <div class="option" onclick="selectOption('Tommy Hilfiger')">Tommy Hilfiger</div>
+            <div class="option" onclick="selectOption('Under Armour')">Under Armour</div>
+            <div class="option" onclick="selectOption('Uniqlo')">Uniqlo</div>
+            <div class="option" onclick="selectOption('Urban Outfitters')">Urban Outfitters</div>
+            <div class="option" onclick="selectOption('Vans')">Vans</div>
+            <div class="option" onclick="selectOption('Victoria\'s Secret / Pink')">Victoria’s Secret / Pink</div>
+            <div class="option" onclick="selectOption('Wrangler')">Wrangler</div>
+            <div class="option" onclick="selectOption('Zara')">Zara</div>
+            <div class="option" onclick="selectOption('Other(Small Business)')">Other(Small Business)</div>
+            <div class="option" onclick="selectOption('Other(Fast Fashion)')">Other(Fast Fashion)</div>
+
+        </div>
+    </div>
+
+
+
+
+    <div class="question-block">
+        <p class="question-text">Select how much you like this item</p>
+        <div class="scale-container horizontal-scale">
+            <label>
+                <input type="radio" name="rating1" value="1" class="bubble">
+                1
+            </label>
+            <label>
+                <input type="radio" name="rating1" value="2" class="bubble">
+                2
+            </label>
+            <label>
+                <input type="radio" name="rating1" value="3" class="bubble">
+                3
+            </label>
+            <label>
+                <input type="radio" name="rating1" value="4" class="bubble">
+                4
+            </label>
+            <label>
+                <input type="radio" name="rating1" value="5" class="bubble">
+                5
+            </label>
+        </div>
+    </div>
+
+    <!-- Question 2: Vertical -->
+    <div class="question-block">
+        <p class="question-text">Purchase Type</p>
+        <div class="scale-container vertical-scale">
+            <label>
+                <input type="radio" name="rating2" value="1" class="bubble">
+                New online
+            </label>
+            <label>
+                <input type="radio" name="rating2" value="2" class="bubble">
+                New in store
+            </label>
+            <label>
+                <input type="radio" name="rating2" value="3" class="bubble">
+                Wholesale/bulk
+            </label>
+            <label>
+                <input type="radio" name="rating2" value="4" class="bubble">
+                Secondhand/Thrifted
+            </label>
+            <label>
+                <input type="radio" name="rating2" value="5" class="bubble">
+                Handmade
+            </label>
+        </div>
+    </div>
+
+
+
+
+
+
+</div>
+
+</div>
+<div id="customPopup" class="popup-overlay">
+    <div class="popup-content">
+        <span class="close-btn" onclick="closePopup()">&times;</span>
+        <p1>Your score:</p1>
+        <p id="popupMessage"></p>
+        <div id="scoreBar"></div> <!-- 🔥 New: Color bar -->
+    </div>
+</div>
+
+
+
+
+<script src="script2.js"></script>
+
+
+
+</body>
+<p1>
+</p1>
+
+
+<footer>
+
+
+
+</footer>
+</html>
